@@ -1,4 +1,3 @@
-<app-header />
 <div class="container">
     <app-header />
     <main class="track-content">
@@ -13,7 +12,7 @@
                     (click)="trackShipment()">Отследить</button>
             </div>
         </section>
-        <section class="track-card track-result" id="trackResult" [class.is-0-visible]="trackResult()">
+        <section class="track-card track-result" id="trackResult" [class.is-visible]="trackResult()">
             <div class="track-result-header">
                 <div class="track-id" id="trackIdValue"></div>
                 <div class="track-routes">
